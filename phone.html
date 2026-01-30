@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samsung Galaxy S25 Shopping UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+    max-width: 1300px;
+    margin: 0 auto;
+    margin-left: 0px;
+}
+
+/* Sidebar Styling */
+.sidebar h3 {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.filter-group {
+    margin-bottom: 20px;
+}
+
+.filter-group ul {
+    list-style: none;
+}
+
+.filter-group li, .filter-group label {
+    font-size: 0.85rem;
+    padding: 4px 0;
+    display: block;
+    cursor: pointer;
+}
+
+.see-more {
+    color: #007185;
+    font-weight: bold;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+}
+
+/* Range Slider */
+.range-slider {
+    position: relative;
+    height: 4px;
+    background: #ddd;
+    margin: 20px 0;
+    border-radius: 2px;
+}
+
+.slider-thumb {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: #007185;
+    border: 2px solid white;
+    border-radius: 50%;
+    top: -6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.slider-thumb.left { left: 0; }
+.slider-thumb.right { right: 0; }
+
+/* Main Content Styling */
+.banner-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.brand-logo { width: 100px; margin-right: 20px; }
+
+.header-text h1 { font-size: 1.2rem; font-weight: normal; }
+.header-text a { font-size: 0.8rem; color: #007185; text-decoration: none; }
+
+.promo-grid {
+    display: flex;
+    gap: 10px;
+}
+
+.hero-video-placeholder {
+    flex: 2;
+    background: #222 url('https://placehold.co/600x400/333/white?text=Gemini+AI+Video') no-repeat center;
+    background-size: cover;
+    height: 350px;
+    position: relative;
+    border-radius: 4px;
+}
+
+.video-overlay {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 200px;
+    font-size: 0.8rem;
+}
+
+.product-card {
+    flex: 1;
+    border: 1px solid #eee;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+.product-card img { width: 100%; height: auto; margin-bottom: 10px; }
+.product-card h4 { font-size: 0.8rem; font-weight: normal; margin-bottom: 5px; }
+
+.rating { color: #ffa41c; font-size: 0.8rem; }
+.rating .count { color: #007185; }
+
+.results-footer {
+    margin-top: 30px;
+    position: relative;
+}
+.product-row{
+    display: flex;
+    margin-top: 10px;
+}
+.sponsored {
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 0.7rem;
+    color: #666;
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    flex-shrink: 0;
+    padding-right: 20px;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+}
+
+.filter-section h4 {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.filter-section ul {
+    list-style: none;
+    font-size: 0.85rem;
+}
+
+.filter-section label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+    cursor: pointer;
+}
+
+.filter-link, .see-more {
+    font-size: 0.85rem;
+    color: #007185;
+    cursor: pointer;
+}
+
+/* Product List */
+.product-list {
+    flex-grow: 1;
+}
+
+.product-row {
+    display: flex;
+    border-top: 1px solid #eee;
+    padding: 20px ;
+
+}
+
+.product-image {
+    width: 250px;
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    margin:  320px ;
+    
+}
+
+.product-image img {
+    max-width: 100%;
+    mix-blend-mode: multiply;
+    padding-right: 460px;
+    
+}
+
+.product-details {
+    flex-grow: 1;
+    padding-left: 60px;
+}
+
+.sponsored {
+    font-size: 0.75rem;
+    color: #565959;
+}
+
+.product-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 5px 0;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.product-title:hover { color: #c45500; }
+
+.rating {
+    font-size: 0.85rem;
+    color: #565959;
+}
+
+.stars { color: #ffa41c; }
+.count { color: #007185; margin-left: 5px; }
+
+.bought-count {
+    font-size: 0.85rem;
+    color: #565959;
+    margin-bottom: 10px;
+}
+
+.price-section {
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.mrp, .discount {
+    font-size: 0.85rem;
+    color: #565959;
+    margin-left: 5px;
+}
+
+.bank-offer {
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+}
+
+.delivery {
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.adds-to-cart{
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    border-radius: 20px;
+    padding: 6px 15px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(213,217,217,.5);
+}
+
+.add-to-cart:hover { background-color: #f7ca00; }
+}</style>
+<script>document.addEventListener('DOMContentLoaded', () => {
+    const thumbs = document.querySelectorAll('.slider-thumb');
+    
+    thumbs.forEach(thumb => {
+        thumb.addEventListener('mousedown', function(e) {
+            const slider = this.parentElement;
+            const sliderWidth = slider.offsetWidth;
+            
+            function onMouseMove(event) {
+                let newLeft = event.clientX - slider.getBoundingClientRect().left;
+                if (newLeft < 0) newLeft = 0;
+                if (newLeft > sliderWidth) newLeft = sliderWidth;
+                
+                thumb.style.left = newLeft + 'px';
+            }
+
+            function onMouseUp() {
+                document.removeEventListener('mousemove', onMouseMove);
+                document.removeEventListener('mouseup', onMouseUp);
+            }
+
+            document.addEventListener('mousemove', onMouseMove);
+            document.addEventListener('mouseup', onMouseUp);
+        });
+    });
+});
+document.addEventListener('DOMContentLoaded', () => {
+    // Basic Add to Cart console log
+    const buttons = document.querySelectorAll('.add-to-cart');
+    buttons.forEach(button => {
+        button.addEventListener('click', () => {
+            alert('Item added to cart!');
+        });
+    });
+
+    // Simple functionality for the "See more" link
+    const seeMore = document.querySelector('.see-more');
+    if(seeMore) {
+        seeMore.addEventListener('click', () => {
+            alert('Expanding brand list...');
+        });
+    }
+});</script>
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+        <section class="filter-group">
+            <h3>Popular Shopping Ideas</h3>
+            <ul>
+                <li>Samsung</li>
+                <li>Oneplus</li>
+                <li>Budget</li>
+                <li>Realme</li>
+                <li class="see-more">⌄ See more</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section class="filter-group">
+            <h3>Delivery Day</h3>
+            <label><input type="checkbox"> Get It by Tomorrow</label>
+            <label><input type="checkbox"> Get It in 2 Days</label>
+        </section>
+
+        <hr>
+
+        <section class="filter-group">
+            <h3>Price</h3>
+            <p class="price-range">₹1 – ₹164,400+</p>
+            <div class="range-slider">
+                <div class="slider-track"></div>
+                <div class="slider-thumb left"></div>
+                <div class="slider-thumb right"></div>
+            </div>
+            <ul class="price-presets">
+                <li>Up to ₹14,000</li>
+                <li>₹14,000 - ₹25,000</li>
+                <li>₹25,000 - ₹50,000</li>
+            </ul>
+        </section>
+    </aside>
+
+    <main class="content">
+        <div class="banner-header">
+            <img src="https://m.media-amazon.com/images/I/6153O4xT45L._AC_UL480_QL65_.jpg" alt="Samsung Logo" class="brand-logo">
+            <div class="header-text">
+                <h1>Galaxy S25 Ultra 5G | Google Gemini</h1>
+                <a href="#">Shop Samsung ></a>
+            </div>
+        </div>
+
+        <div class="promo-grid">
+            <div class="hero-video-placeholder">
+                <div class="video-overlay">
+                    <p>Gemini, what's the best way to style this outfit for...</p>
+                </div>
+                <div class="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBq_Ji6-SNULCHxtrlXcCpSvHTzLXz98dW3w&s">
+                    <span>⏸</span>
+                    <span>🔊</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/41Z6HmfzIML._AC_SR250,250_QL65_.jpg" alt="S25 Ultra">
+                <h6>Samsung Galaxy S25 Ultra 5G AI Smartphon...</h6>
+                <div class="rating">4.3 ★★★★☆ <span class="count">784</span></div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/418mFfRZu-L._AC_SR250,250_QL65_.jpg" alt="S25 Ultra">
+                <h6>Samsung Galaxy S25 Ultra 5G AI Smartphon...</h6>
+                <div class="rating">4.3 ★★★★☆ <span class="count">784</span></div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/41O1LXAEC5L._AC_SR250,250_QL65_.jpg" alt="S25 Ultra">
+                <h4>Samsung Galaxy S25 Ultra 5G AI Smartphon...</h4>
+                <div class="rating">4.3 ★★★★☆ <span class="count">784</span></div>
+            </div>
+        </div>
+
+        <div class="results-footer">
+            <h2>Results</h2>
+            <p>Check each product page for other buying options.</p>
+            <span class="sponsored">Sponsored ⓘ</span>
+        </div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+
+<div class="container">
+    <aside class="sidebar">
+        <div class="filter-section">
+            <p class="filter-link">Over ₹50,000</p>
+        </div>
+
+        <div class="filter-section">
+            <h4>Deals & Discounts</h4>
+            <ul>
+                <li>All Discounts</li>
+                <li>Today's Deals</li>
+            </ul>
+        </div>
+
+        <div class="filter-section">
+            <h4>Brands</h4>
+            <label><input type="checkbox"> Samsung</label><br>
+            <label><input type="checkbox"> Apple</label><br>
+            <label><input type="checkbox"> Redmi</label><br>
+            <label><input type="checkbox"> OnePlus</label><br>
+            <label><input type="checkbox"> realme</label><br>
+            <label><input type="checkbox"> Motorola</label><br>
+            <label><input type="checkbox"> Nothing</label><br>
+            <p class="see-more">⌄ See more</p><br>
+        </div>
+
+        <div class="filter-section">
+            <h4>Storage Capacity</h4>
+            <label><input type="checkbox"> Up to 3.9 GB</label><br>
+            <label><input type="checkbox"> 8 GB</label><br>
+            <label><input type="checkbox"> 16 GB</label><br>
+            <label><input type="checkbox"> 32 GB</label><br>
+            <label><input type="checkbox"> 64 GB</label><br>
+            <label><input type="checkbox"> 128 GB</label><br>
+        </div>
+    </aside>
+
+    <main class="product-list">
+        <div class="product-row">
+            <div class="product-image">
+                <img src="https://m.media-amazon.com/images/I/4143cMel2GL._AC_UY327_FMwebp_QL65_.jpg" alt="Samsung M06">
+            </div>
+            <div class="product-details">
+                <span class="sponsored">Sponsored ⓘ</span>
+                <h2 class="product-title"><h4>Samsung Galaxy M06 5G (Sage Green, 6GB RAM, 128 GB Storage) | MediaTek Dimensity 6300 | AnTuTu Score 422K+ | 12 5G Bands| 25W Fast Charging | 4 Gen of OS Upgrades |...</h4></h2>
+                <div class="rating">
+                    4.0 <span class="stars">★★★★☆</span> <span class="count">(5.3K)</span>
+                </div>
+                <p class="bought-count">3K+ bought in past month</p>
+                <div class="price-section">
+                    <span class="price">₹11,499</span>
+                    <span class="mrp">M.R.P.: <del>₹15,499</del></span>
+                    <span class="discount">(26% off)</span>
+                </div>
+                <p class="bank-offer">Up to 5% back with Amazon Pay ICI...</p>
+                <p class="delivery">FREE delivery <strong>Mon, 22 Dec</strong></p>
+                <button class="adds-to-cart">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="product-row">
+            <div class="product-image">
+                <img src="https://m.media-amazon.com/images/I/71evPv-TvmL._AC_UY327_FMwebp_QL65_.jpg" alt="Galaxy S25 FE">
+            </div>
+            <div class="product-details">
+                <span class="sponsored">Sponsored ⓘ</span>
+                <h2 class="product-title"><h5>Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM, 512GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery Life</h2></h5>
+                <div class="rating">
+                    4.2 <span class="stars">★★★★☆</span> <span class="count">(28)</span>
+                </div>
+                <div class="price-section">
+                    <span class="price">₹77,999</span>
+                </div>
+                <p class="bank-offer">Save extra with No Cost EMI</p>
+                <p class="delivery">FREE delivery <strong>Mon, 22 Dec</strong></p>
+                <button class="adds-to-cart">Add to cart</button>
+            </div>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
